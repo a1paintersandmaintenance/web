@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>A1 Referral Rewards | Share the Shine</title>
+<meta name="description" content="Love our work? Refer a friend to A1 Painters & Property Maintenance. You both get rewarded with credits and discounts on your next painting or maintenance project." />
+<meta name="theme-color" content="#151009" />
+<meta name="color-scheme" content="light only">
+
+<!-- SECURITY: Stops search engines from indexing this private page -->
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,900;1,500;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* --- VARIABLES FROM INDEX.HTML --- */
+:root{
+  color-scheme: light only;
+  --bg: #fdfbf9;
+  --bg-alt: #f7f1ec;
+  --bg-card: #ffffff;
+  --text: #4b3a32;
+  --heading: #221512;
+  --muted: #8c766c;
+  --muted-2: #b09a90;
+  --border: #ece1d9;
+  --line: #e6d9cf;
+  --ink: #151009;
+  --orange: #C24D33;
+  --orange-deep: #7A2E1E;
+  --orange-bright: #FF7A59;
+  --orange-soft: #FFA98A;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Inter', -apple-system, sans-serif;
+  --max: 1220px;
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+body{ font-family:var(--sans); background:var(--bg); color:var(--text); line-height:1.75; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+h1,h2,h3,h4{ font-family:var(--serif); font-weight:700; line-height:1.15; letter-spacing:-.015em; color:var(--heading); }
+.wrap{ width:min(100% - 3rem, var(--max)); margin-inline:auto; }
+section{ position:relative; padding:clamp(4rem,7vw,6rem) 0; }
+
+/* --- ANIMATIONS --- */
+.anim-fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+.in-view { opacity: 1; transform: translate(0) !important; }
+.delay-1 { transition-delay: 0.1s; } .delay-2 { transition-delay: 0.2s; } .delay-3 { transition-delay: 0.3s; }
+
+/* --- TYPOGRAPHY & UI ELEMENTS --- */
+.eyebrow{ font-size:.72rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--orange); display:inline-flex; align-items:center; gap:.85rem; margin-bottom:1rem; }
+.eyebrow::before{ content:''; width:34px; height:1px; background:var(--orange); }
+.eyebrow.center::after{ content:''; width:34px; height:1px; background:var(--orange); }
+.section-title{ font-size:clamp(2rem, 4.5vw, 3.2rem); margin-bottom:1rem; }
+.lede{ color:var(--muted); font-size:1.05rem; max-width:66ch; line-height:1.85; margin-inline:auto; }
+.sec-head{ text-align:center; margin-bottom:3rem; }
+
+/* --- SIMPLIFIED HEADER (LOGO ONLY) --- */
+header{ position:fixed; top:0; left:0; right:0; z-index:9000; padding:1.1rem 0; transition:all .4s ease; border-bottom:1px solid transparent; background:transparent; }
+header.scrolled{ background:rgba(255,255,255,.95); backdrop-filter:blur(20px); border-bottom-color:var(--border); padding:.7rem 0; box-shadow:0 4px 20px rgba(0,0,0,.03); }
+.header-inner{ display:flex; align-items:center; justify-content:flex-start; gap:2rem; }
+.brand{ display:flex; align-items:center; gap:.9rem; flex-shrink:0; }
+.logo-container { width: 52px; height: 52px; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #fff; flex-shrink: 0; box-shadow:0 2px 10px rgba(0,0,0,.12); }
+.logo-container img { width: 100%; height: 100%; object-fit: cover; }
+.brand-text{ display:flex; flex-direction:column; line-height:1; }
+.brand-text strong{ font-family:var(--serif); font-size:1.08rem; font-weight:700; color:#fff; }
+.brand-text strong .amp{ color:var(--orange-soft); font-style:italic; }
+.brand-text em{ font-family:var(--sans); font-style:normal; font-size:.52rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--orange-soft); margin-top:.36rem; }
+header.scrolled .brand-text strong{ color:var(--heading); }
+header.scrolled .brand-text strong .amp { color: var(--orange); }
+header.scrolled .brand-text em{ color:var(--orange); }
+
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:.6rem; font-family:var(--sans); font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; padding:1rem 1.9rem; border-radius:100px; transition:all .35s ease; white-space:nowrap; cursor:pointer; }
+.btn-gold{ background:linear-gradient(135deg, var(--orange) 0%, var(--orange-deep) 100%); color:#fff; box-shadow:0 10px 26px -10px rgba(194,77,51,.55); }
+.btn-gold:hover{ transform:translateY(-3px); box-shadow:0 18px 38px -12px rgba(255,122,89,.5); }
+
+/* --- HERO SECTION --- */
+#ref-hero { background: var(--ink); padding: clamp(8rem, 15vh, 11rem) 0 5rem; text-align: center; position: relative; overflow: hidden; }
+#ref-hero::before { content:''; position:absolute; inset:0; background: radial-gradient(55% 55% at 50% 20%, rgba(194,77,51,.25), transparent 70%); pointer-events:none; }
+#ref-hero h1 { color: #fff; font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 1.2rem; position: relative; z-index: 2; }
+#ref-hero h1 em { color: var(--orange-soft); font-style: italic; }
+#ref-hero p { color: rgba(248,241,234,.7); font-size: 1.1rem; max-width: 600px; margin: 0 auto; position: relative; z-index: 2; }
+
+/* --- HOW IT WORKS --- */
+.how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
+.how-step { text-align: center; padding: 2rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 10px 30px rgba(122,46,30,.03); }
+.step-num { width: 50px; height: 50px; margin: 0 auto 1.2rem; border-radius: 50%; display: grid; place-items: center; background: var(--bg-alt); color: var(--orange); font-family: var(--serif); font-size: 1.4rem; font-weight: 700; border: 1px solid var(--border); }
+.how-step h3 { font-size: 1.2rem; margin-bottom: .5rem; }
+.how-step p { color: var(--muted); font-size: .92rem; }
+
+/* --- REWARD CARDS --- */
+.tiers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem; align-items: start; }
+.tier-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 2.5rem 2rem; box-shadow: 0 15px 40px -20px rgba(122,46,30,.15); transition: all .4s ease; position: relative; }
+.tier-card:hover { border-color: var(--orange); transform: translateY(-5px); box-shadow: 0 25px 50px -20px rgba(194,77,51,.25); z-index: 10; }
+.tier-card.popular { border-top: 5px solid var(--orange); background: linear-gradient(to bottom, rgba(194,77,51,.03), #fff 15%); }
+
+.tier-name { font-size: 1.4rem; margin-bottom: .5rem; }
+.tier-desc { font-size: .88rem; color: var(--muted); margin-bottom: 1.5rem; min-height: 40px; }
+.tier-prices { display: flex; flex-direction: column; gap: 1rem; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 1.5rem 0; margin-bottom: 1.5rem; }
+.price-box { display: flex; justify-content: space-between; align-items: center; }
+.price-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--muted); }
+.price-val { font-family: var(--serif); font-size: 1.6rem; font-weight: 700; color: var(--heading); }
+.price-val.highlight { color: var(--orange); }
+
+/* Interactive Expand */
+.tier-toggle { width: 100%; display: flex; align-items: center; justify-content: space-between; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--orange); transition: color .3s; }
+.tier-toggle svg { width: 16px; height: 16px; transition: transform .4s ease; }
+.tier-card.active .tier-toggle svg { transform: rotate(180deg); }
+
+/* THE SCROLLABLE LIST FIX */
+.tier-details { max-height: 0; overflow: hidden; transition: max-height .5s ease, opacity .4s ease; opacity: 0; }
+.tier-card.active .tier-details { max-height: 350px; opacity: 1; margin-top: 1.5rem; }
+
+.tier-details-inner {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+/* Custom Scrollbar */
+.tier-details-inner::-webkit-scrollbar { width: 6px; }
+.tier-details-inner::-webkit-scrollbar-track { background: var(--bg-alt); border-radius: 10px; }
+.tier-details-inner::-webkit-scrollbar-thumb { background: var(--orange-soft); border-radius: 10px; }
+.tier-details-inner::-webkit-scrollbar-thumb:hover { background: var(--orange); }
+
+/* Job List Formatting */
+.job-category { margin-bottom: 1rem; }
+.job-category:last-child { margin-bottom: 0; }
+.job-category h5 { font-family: var(--sans); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--heading); margin-bottom: 0.4rem; border-bottom: 1px solid var(--border); padding-bottom: 0.2rem; }
+.job-category ul { list-style: none; padding: 0; margin: 0; }
+.job-category li { font-size: 0.85rem; color: var(--text); margin-bottom: 0.3rem; padding-left: 1rem; position: relative; }
+.job-category li::before { content: '•'; color: var(--orange); position: absolute; left: 0; font-size: 1.1rem; line-height: 1; top: 1px; }
+
+/* --- FORM SECTION --- */
+#ref-form-sec { background: var(--bg-alt); }
+.form-card { max-width: 700px; margin: 0 auto; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 3rem; box-shadow: 0 30px 70px -35px rgba(122,46,30,.25); position: relative; overflow: hidden; }
+.form-card::before { content:''; position:absolute; top:0; left:0; right:0; height:5px; background:linear-gradient(90deg, var(--orange-deep), var(--orange), var(--orange-bright)); }
+.field { margin-bottom: 1.2rem; text-align: left; }
+.field label { display: block; font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: .5rem; }
+.field input, .field select { width: 100%; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 11px; padding: 1rem 1.2rem; font-family: var(--sans); font-size: .95rem; color: var(--heading); transition: all .3s ease; outline: none; }
+.field input:focus, .field select:focus { border-color: var(--orange); background: #fff; box-shadow: 0 0 0 3px rgba(194,77,51,.14); }
+.submit-btn { width: 100%; margin-top: 1rem; padding: 1.1rem; }
+
+/* --- FOOTER --- */
+footer{ background:var(--ink); padding:4rem 0 2rem; color:#a89184; }
+.footer-grid{ display:grid; grid-template-columns:1.5fr 1fr 1fr 1.3fr; gap:2.8rem; padding-bottom:2.8rem; border-bottom:1px solid #2b1d16; }
+.footer-brand .brand-text strong{ color:#fff; }
+.footer-brand p{ font-size:.86rem; line-height:1.85; margin:1.2rem 0 1.5rem; max-width:36ch; }
+.footer-col h4{ font-family:var(--sans); font-size:.66rem; letter-spacing:.24em; text-transform:uppercase; color:var(--orange-soft); font-weight:700; margin-bottom:1.4rem; }
+.footer-col ul{ list-style:none; display:flex; flex-direction:column; gap:.8rem; }
+.footer-col a{ font-size:.86rem; transition:all .3s ease; display:inline-block; color:#a89184; }
+.footer-col a:hover{ color:var(--orange-soft); transform:translateX(4px); }
+.footer-bottom{ padding-top:1.7rem; display:flex; justify-content:space-between; align-items:center; gap:1.5rem; flex-wrap:wrap; font-size:.75rem; }
+
+@media (max-width: 860px) {
+  .how-grid, .tiers-grid { grid-template-columns: 1fr; }
+  .form-card { padding: 2rem 1.5rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .tier-details.active { max-height: 400px; }
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap header-inner">
+    <!-- LOGO ONLY HEADER -->
+    <a href="index.html" class="brand" aria-label="A1 Painters and Property Maintenance — Home">
+      <div class="logo-container">
+        <img src="logo.jpg" alt="A1 Painters Logo" width="52" height="52" loading="eager">
+      </div>
+      <span class="brand-text">
+        <strong>A1 PAINTERS <span class="amp">&amp;</span></strong>
+        <em>Property Maintenance</em>
+      </span>
+    </a>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="ref-hero">
+  <div class="wrap">
+    <span class="eyebrow center" style="color: var(--orange-soft); justify-content: center;">A1 Referral Rewards</span>
+    <h1>Share the Shine. <br><em>Reap the Rewards.</em></h1>
+    <p>Love what we did with your place? Refer a friend or neighbour to A1 Painters. When they book and complete a qualifying job, <strong>you both get rewarded.</strong></p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="section-title">How It Works</h2>
+      <p class="lede">Three simple steps to earn your credit.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-step anim-fade-up delay-1">
+        <div class="step-num">1</div>
+        <h3>Refer a Friend</h3>
+        <p>Tell them about A1, or fill out the form below to send us their details.</p>
+      </div>
+      <div class="how-step anim-fade-up delay-2">
+        <div class="step-num">2</div>
+        <h3>They Book & Complete</h3>
+        <p>Your friend mentions your name when booking and completes their project with us.</p>
+      </div>
+      <div class="how-step anim-fade-up delay-3">
+        <div class="step-num">3</div>
+        <h3>You Both Save</h3>
+        <p>They get an immediate discount, and you receive a credit towards your next service.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REWARD TIERS -->
+<section style="background: var(--bg-alt);">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow center">The Rewards</span>
+      <h2 class="section-title">Everyone Wins</h2>
+      <p class="lede">Rewards are based on the size of the completed job. Click "View Qualifying Jobs" to see what fits in each category.</p>
+    </div>
+
+    <div class="tiers-grid">
+      
+      <!-- SMALL JOB -->
+      <div class="tier-card anim-fade-up delay-1">
+        <h3 class="tier-name">Small Job</h3>
+        <p class="tier-desc">Perfect for quick touch-ups and basic maintenance.</p>
+        <div class="tier-prices">
+          <div class="price-box"><span class="price-label">You Get</span><span class="price-val highlight">$30 Credit</span></div>
+          <div class="price-box"><span class="price-label">They Get</span><span class="price-val">$30 Off</span></div>
+        </div>
+        <button class="tier-toggle" onclick="toggleTier(this)">
+          <span>View Qualifying Jobs</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="tier-details">
+          <div class="tier-details-inner">
+            <div class="job-category">
+              <h5>Painting</h5>
+              <ul>
+                <li>Single-wall or feature wall painting</li>
+                <li>Small bedroom, bathroom, or laundry</li>
+                <li>Single door, frame, skirting, or architrave</li>
+                <li>Ceiling touch-ups</li>
+                <li>Small garage or fence repainting</li>
+                <li>Minor exterior touch-ups</li>
+                <li>Small office or retail wall touch-ups</li>
+              </ul>
+            </div>
+            <div class="job-category">
+              <h5>Roof Restoration</h5>
+              <ul>
+                <li>Minor roof tile or pointing repairs</li>
+                <li>Small isolated roof repairs</li>
+                <li>Small areas of roof coating touch-ups</li>
+              </ul>
+            </div>
+            <div class="job-category">
+              <h5>Drywall & Plaster</h5>
+              <ul>
+                <li>Small nail-hole repairs and minor dents</li>
+                <li>Small plasterboard or ceiling patches</li>
+                <li>Minor wall cracks and surface imperfections</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MEDIUM JOB -->
+      <div class="tier-card popular anim-fade-up delay-2">
+        <h3 class="tier-name">Medium Job</h3>
+        <p class="tier-desc">Great for single rooms or general home upkeep.</p>
+        <div class="tier-prices">
+          <div class="price-box"><span class="price-label">You Get</span><span class="price-val highlight">$50 Credit</span></div>
+          <div class="price-box"><span class="price-label">They Get</span><span class="price-val">$50 Off</span></div>
+        </div>
+        <button class="tier-toggle" onclick="toggleTier(this)">
+          <span>View Qualifying Jobs</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="tier-details">
+          <div class="tier-details-inner">
+            <div class="job-category">
+              <h5>Painting</h5>
+              <ul>
+                <li>Painting 2 to 3 rooms</li>
+                <li>Multiple bedrooms, ceilings, or living areas</li>
+                <li>Kitchen and dining area repainting</li>
+                <li>Full garage interior or medium fence repainting</li>
+                <li>Partial exterior house repainting</li>
+                <li>Pergola and outdoor structure repainting</li>
+                <li>Apartment interior repainting</li>
+                <li>Small commercial building, retail, or café</li>
+              </ul>
+            </div>
+            <div class="job-category">
+              <h5>Roof Restoration</h5>
+              <ul>
+                <li>Partial roof restoration</li>
+                <li>Restoration of a detached garage roof</li>
+                <li>Multiple roof tile replacements</li>
+                <li>Moderate roof preparation, coating, and repointing</li>
+                <li>Partial commercial roof restoration</li>
+              </ul>
+            </div>
+            <div class="job-category">
+              <h5>Drywall & Plaster</h5>
+              <ul>
+                <li>Multiple wall repairs throughout a property</li>
+                <li>Several plasterboard replacements</li>
+                <li>Medium-sized ceiling repairs</li>
+                <li>Water-damaged wall repairs</li>
+                <li>Repairing and repainting several rooms</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BIG JOB -->
+      <div class="tier-card anim-fade-up delay-3">
+        <h3 class="tier-name">Big Job</h3>
+        <p class="tier-desc">For major transformations and full repaints.</p>
+        <div class="tier-prices">
+          <div class="price-box"><span class="price-label">You Get</span><span class="price-val highlight">$100 Credit</span></div>
+          <div class="price-box"><span class="price-label">They Get</span><span class="price-val">$200 Off</span></div>
+        </div>
+        <button class="tier-toggle" onclick="toggleTier(this)">
+          <span>View Qualifying Jobs</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="tier-details">
+          <div class="tier-details-inner">
+            <div class="job-category">
+              <h5>Painting</h5>
+              <ul>
+                <li>Full interior or exterior home repaint</li>
+                <li>Painting 4 or more rooms</li>
+                <li>Multi-storey or complete heritage home repainting</li>
+                <li>Full apartment complex interior projects</li>
+                <li>Extensive ceiling, wall, and trim repainting</li>
+                <li>Full commercial office or retail shop repaint</li>
+                <li>Warehouse interior/exterior repainting</li>
+                <li>Multi-storey commercial or strata building painting</li>
+              </ul>
+            </div>
+            <div class="job-category">
+              <h5>Roof Restoration</h5>
+              <ul>
+                <li>Complete residential roof restoration</li>
+                <li>Full tile roof preparation, repairs, and coating</li>
+                <li>Extensive roof repointing and rebedding</li>
+                <li>Substantial tile replacement</li>
+                <li>Complete commercial roof or warehouse restoration</li>
+              </ul>
+            </div>
+            <div class="job-category">
+              <h5>Drywall & Plaster</h5>
+              <ul>
+                <li>Extensive plasterboard replacement</li>
+                <li>Full-room or multiple-room drywall restoration</li>
+                <li>Large-scale ceiling replacement</li>
+                <li>Extensive water-damage restoration</li>
+                <li>Major wall and ceiling resurfacing</li>
+                <li>Full commercial ceiling or partition restoration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- REFERRAL FORM -->
+<section id="ref-form-sec">
+  <div class="wrap">
+    <div class="form-card anim-fade-up">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="eyebrow center">Submit a Referral</span>
+        <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Send us their details</h2>
+        <p style="color: var(--muted); font-size: 0.95rem;">Fill this out and we'll reach out to your friend with a free quote.</p>
+      </div>
+
+      <!-- REAL WEB3FORMS INTEGRATION -->
+      <form id="referralForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="4ca25d5c-2e63-4dbd-baeb-090515007d39">
+        <input type="hidden" name="subject" value="New A1 Referral Received!">
+        <input type="hidden" name="from_name" value="A1 Website Referrals">
+
+        <!-- SECURITY: Honeypot field to catch spam bots -->
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="field">
+            <label>Your Name *</label>
+            <input type="text" name="Referrer_Name" required placeholder="e.g. Sarah Thompson">
+          </div>
+          <div class="field">
+            <label>Friend's Name *</label>
+            <input type="text" name="Friend_Name" required placeholder="e.g. John Doe">
+          </div>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="field">
+            <label>Friend's Phone *</label>
+            <input type="tel" name="Friend_Phone" required placeholder="04XX XXX XXX">
+          </div>
+          <div class="field">
+            <label>Estimated Job Size</label>
+            <select name="Job_Size" required>
+              <option value="">Select an option...</option>
+              <option value="Small Job">Small (Touch-ups, small wash)</option>
+              <option value="Medium Job">Medium (2-4 rooms, maintenance)</option>
+              <option value="Big Job">Big (Full repaint, roof, exterior)</option>
+              <option value="Unsure">Unsure / Needs a quote</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field" style="margin-top: 0.5rem;">
+          <label style="display: flex; align-items: flex-start; gap: 0.5rem; text-transform: none; letter-spacing: normal; font-weight: 500; cursor: pointer;">
+            <input type="checkbox" name="Consent_Given" value="Yes" required style=" width: 16px; height: 16px; margin-top: 4px; accent-color: var(--orange);">
+            <span style="font-size: 0.85rem; color: var(--muted);">I agree to the <a href="terms-and-conditions.html" target="_blank" style="color: var(--orange); text-decoration: underline;">Terms-and-Conditions</a> and confirm my friend is happy to be contacted by A1 Painters.</span>
+          </label>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn btn-gold submit-btn">Send Referral</button>
+      </form>
+
+      <div id="successMsg" style="display: none; text-align: center; padding: 2rem 0;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 50px; height: 50px; margin: 0 auto 1rem;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <h3 style="color: var(--heading); margin-bottom: 0.5rem;">Referral Sent Successfully!</h3>
+        <p style="color: var(--muted);">Thank you. We have received your referral and will reach out to your friend shortly to discuss their project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="margin-bottom:.8rem;">
+          <div class="logo-container"><img src="logo.jpg" alt="A1 Painters Logo" width="52" height="52" loading="lazy"></div>
+          <span class="brand-text"><strong style="color:#fff;">A1 PAINTERS <span class="amp" style="color:var(--orange-soft);">&amp;</span></strong><em style="color:var(--orange-soft);">Property Maintenance</em></span>
+        </div>
+        <p>Premium painting and property maintenance across Adelaide. Fourteen years of proper preparation, premium materials, and finishes that last.</p>
+        <p style="font-size:.8rem; color:#6f5a4e;">Painting Licence BLD301972</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="s1.html">Interior Painting</a></li>
+          <li><a href="s2.html">Exterior Painting</a></li>
+          <li><a href="s3.html">Roof Restoration</a></li>
+          <li><a href="s4.html">Commercial Painting</a></li>
+          <li><a href="s5.html">Heritage Facade</a></li>
+          <li><a href="s6.html">Drywall Repair</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About A1</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+61469786255">0469 786 255</a></li>
+          <li><a href="mailto:a1paintersandmaintenance@gmail.com">a1paintersandmaintenance@gmail.com</a></li>
+          <li>Adelaide, SA &amp; surrounds</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> <b>A1 Painters &amp; Property Maintenance</b>. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  var header = document.getElementById('header');
+  window.addEventListener('scroll', function () {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.anim-fade-up').forEach(el => observer.observe(el));
+
+  function toggleTier(button) {
+    var card = button.closest('.tier-card');
+    document.querySelectorAll('.tier-card').forEach(c => {
+      if (c !== card) c.classList.remove('active');
+    });
+    card.classList.toggle('active');
+  }
+
+  const form = document.getElementById('referralForm');
+  const submitBtn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault(); 
+    
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = 'Sending...';
+    submitBtn.style.opacity = '0.7';
+    submitBtn.disabled = true;
+
+    const formData = new FormData(form);
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: formData
+    })
+    .then(async (response) => {
+      let json = await response.json();
+      if (response.status == 200) {
+        form.style.display = 'none';
+        document.getElementById('successMsg').style.display = 'block';
+      } else {
+        console.log(response);
+        alert(json.message || "Something went wrong. Please try again.");
+        submitBtn.innerHTML = originalText;
+        submitBtn.style.opacity = '1';
+        submitBtn.disabled = false;
+      }
+    })
+    .catch(error => {
+      console.log(error);
+      alert("Something went wrong. Please check your internet connection.");
+      submitBtn.innerHTML = originalText;
+      submitBtn.style.opacity = '1';
+      submitBtn.disabled = false;
+    });
+  });
+</script>
+</body>
+</html>

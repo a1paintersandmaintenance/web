@@ -1,0 +1,6 @@
+Contact: mailto:a1paintersandmaintenance@gmail.com
+Expires: 2027-12-31T23:59:00.000Z
+Preferred-Languages: en-AU, en
+Canonical: https://www.a1paintersandmaintenance.com.au/.well-known/security.txt
+Policy: https://www.a1paintersandmaintenance.com.au/privacy.html
+Acknowledgments: https://www.a1paintersandmaintenance.com.au/about.html

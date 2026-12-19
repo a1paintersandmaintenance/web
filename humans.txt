@@ -1,0 +1,13 @@
+/* TEAM */
+Company: A1 Painters and Maintenance Pty Ltd
+Owner & CEO: Ali
+Location: Adelaide, South Australia
+Contact: 0469 786 255
+Email: a1paintersandmaintenance@gmail.com
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript
+Components: JSON-LD Structured Data, Open Graph, Twitter Cards
+Software: Custom static site
+Language: en-AU
+Last updated: 2026-12-19
